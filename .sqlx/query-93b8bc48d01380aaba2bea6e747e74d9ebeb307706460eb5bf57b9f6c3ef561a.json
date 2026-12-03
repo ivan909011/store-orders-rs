@@ -1,0 +1,14 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO carts (id, status) VALUES ($1, 'open')",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Uuid"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "93b8bc48d01380aaba2bea6e747e74d9ebeb307706460eb5bf57b9f6c3ef561a"
+}
